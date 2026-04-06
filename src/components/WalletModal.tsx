@@ -15,11 +15,11 @@ import { useWalletStore } from "@/store/useWalletStore";
 const WALLET_LIST = [
   {
     name: "Phantom" as WalletName,
-    icon: "https://phantom.app/img/logo_v2.svg",
+    icon: "https://mintcdn.com/phantom-e50e2e68/tU9g5MXFXgx4l6Em/resources/images/Phantom_SVG_Icon.svg?w=2500&fit=max&auto=format&n=tU9g5MXFXgx4l6Em&q=85&s=ddab78f4ad3f67c051731b194ca9e550",
   },
   {
     name: "Solflare" as WalletName,
-    icon: "https://solflare.com/favicon.svg",
+    icon: "https://www.solflare.com/wp-content/uploads/2024/11/App-Icon.svg",
   },
   {
     name: "Backpack" as WalletName,
