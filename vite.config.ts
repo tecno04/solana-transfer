@@ -5,7 +5,16 @@ import { nodePolyfills } from "vite-plugin-node-polyfills";
 import path from "path";
 
 export default defineConfig({
-  plugins: [react(), tailwindcss(), nodePolyfills()],
+  oxc: {
+    define: {
+      global: "globalThis"
+    }
+  },
+  plugins: [
+    react(), 
+    tailwindcss(), 
+    //nodePolyfills()
+  ],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
